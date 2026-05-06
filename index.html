@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Transport auto rapid din Germania, Franța, Polonia către România. Preluare în 24h. Ofertă rapidă.">
+  <meta name="keywords" content="transport auto europa, transport masini germania romania, transport auto international, platforma auto, transport masini, livrare masini europa, car transport europe, transport auto germania romania">
+  <meta name="author" content="AutoTransportEuropa">
+  <meta property="og:title" content="Transport auto Germania România | Livrare rapidă Europa">
+  <meta property="og:description" content="Transport auto rapid din Germania, Franța, Polonia către România. Preluare în 24h. Asigurare inclusă.">
+  <title>Transport auto Germania România | Livrare rapidă Europa</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://api.telegram.org">
+  <link rel="dns-prefetch" href="https://wa.me">
+  <link rel="preload" as="image" href="Transport_pics/transport-hero.jpg">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome pentru iconuri -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">
+      <span class="logo-icon">🚛</span>
+      <span class="logo-text">AutoTransport<strong>Europa</strong></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"    data-i18n="nav_home">Acasă</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Ofertă rapidă</a></li>
+      <li><a href="#how"     data-i18n="nav_how">Cum funcționează</a></li>
+      <li><a href="#reviews" data-i18n="nav_reviews">Recenzii</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn">EN</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Meniu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="hero-bg-slider">
+    <div class="hero-bg-slide active" style="background-image:url('Transport_pics/transport-hero.jpg')"></div>
+    <div class="hero-bg-slide" style="background-image:url('Transport_pics/transport_hero2.jpg')"></div>
+    <div class="hero-bg-slide" style="background-image:url('Transport_pics/transport_hero3.jpg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge" data-i18n="hero_badge">⚡ Răspuns în 15 minute</div>
+    <h1 data-i18n="hero_title">Îți aducem mașina din Europa în România, rapid și fără stres</h1>
+    <p class="hero-sub" data-i18n="hero_subtitle">Preluare în 24h. Livrare în 3–5 zile. Plătești doar la final.</p>
+    <form id="heroForm" class="hero-form" novalidate>
+      <div class="form-group">
+        <input type="tel" id="hf_phone" autocomplete="tel" inputmode="numeric" placeholder="07xx xxx xxx" required autofocus>
+      </div>
+      <div class="form-group">
+        <input type="text" id="hf_route" placeholder="Germania → România (ex: Berlin → București)" required>
+      </div>
+      <div class="form-group">
+        <select id="hf_vehicle">
+          <option value="autoturism" data-i18n="vt1">Autoturism</option>
+          <option value="suv"        data-i18n="vt2">SUV</option>
+          <option value="van"        data-i18n="vt3">Van / Monovolum</option>
+          <option value="pickup"     data-i18n="vt4">Pickup</option>
+          <option value="electrica"  data-i18n="vt5">Mașină electrică</option>
+          <option value="moto"       data-i18n="vt6">Motocicletă</option>
+        </select>
+      </div>
+      <button type="submit" id="hfSubmit" class="btn-submit" data-i18n="hf_submit">Primește ofertă în 15 minute</button>
+      <p class="btn-micro-note">≈ 15 sec completare</p>
+      <p class="sub-cta-note" data-i18n="hf_sub_note">Te sunăm rapid. Fără obligații.</p>
+      <div id="heroFormMsg" class="form-msg" role="alert"></div>
+      <p class="hero-trust-strip">✔ Fără avans &nbsp;·&nbsp; ✔ Fără riscuri &nbsp;·&nbsp; ✔ Comunicare constantă</p>
+    </form>
+    <div class="hero-urgency">
+      <span>🔥</span>
+      <span data-i18n="urgency_text">Locuri limitate pe fiecare cursă săptămânală</span>
+    </div>
+    <div class="hero-btns">
+      <a href="https://wa.me/40700000000?text=Salut%2C+vreau+oferta+transport+auto%3A%0AGermania+-%3E+Romania%0ATelefon%3A+" class="btn-wa" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i><span data-i18n="hero_wa">Scrie acum pe WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="hero-scroll-hint">
+  <a href="#how"><span>Vezi cum funcționează</span> <i class="fas fa-chevron-down"></i></a>
+</div>
+
+<!-- ===== TRUST STRIP ===== -->
+<div class="trust-strip">
+  <div class="trust-item"><i class="fas fa-car"></i><span data-i18n="trust1">+1200 livrări</span></div>
+  <div class="trust-item"><i class="fas fa-check-circle"></i><span data-i18n="trust2">0 incidente</span></div>
+  <div class="trust-item"><i class="fas fa-shield-alt"></i><span data-i18n="trust3">Asigurare inclusă</span></div>
+</div>
+
+<!-- ===== FORMULAR RAPID ===== -->
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 data-i18n="contact_title">Primește oferta ta gratuită</h2>
+    <p class="contact-sub" data-i18n="contact_sub">Completezi în 30 sec. Răspundem în 15 minute.</p>
+    <form id="contactForm" class="contact-form" novalidate>
+      <div class="form-group">
+        <label for="f_phone" data-i18n="f_phone">Telefon *</label>
+        <input type="tel" id="f_phone" name="phone" autocomplete="tel" inputmode="numeric" placeholder="07xx xxx xxx" required>
+      </div>
+      <div class="form-row-2">
+        <div class="form-group">
+          <label for="f_from" data-i18n="f_from">Plecare *</label>
+          <input type="text" id="f_from" name="from_country" placeholder="Germania" required>
+        </div>
+        <div class="form-group">
+          <label for="f_to" data-i18n="f_to">Destinație *</label>
+          <input type="text" id="f_to" name="to_country" placeholder="România" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="f_vehicle" data-i18n="f_vehicle">Tip vehicul</label>
+        <select id="f_vehicle" name="vehicle_type">
+          <option value="autoturism" data-i18n="vt1">Autoturism</option>
+          <option value="suv"        data-i18n="vt2">SUV</option>
+          <option value="van"        data-i18n="vt3">Van / Monovolum</option>
+          <option value="pickup"     data-i18n="vt4">Pickup</option>
+          <option value="electrica"  data-i18n="vt5">Mașină electrică</option>
+          <option value="moto"       data-i18n="vt6">Motocicletă</option>
+        </select>
+      </div>
+      <button type="button" class="toggle-optional" id="toggleOptional">
+        <span data-i18n="optional_toggle">+ Detalii opționale</span>
+        <i class="fas fa-chevron-down"></i>
+      </button>
+      <div class="optional-fields" id="optionalFields">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="f_name" data-i18n="f_name_lbl">Nume</label>
+            <input type="text" id="f_name" name="name" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="f_email" data-i18n="f_email_lbl">Email</label>
+            <input type="email" id="f_email" name="email" autocomplete="email">
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="f_state" data-i18n="f_state">Stare vehicul</label>
+            <select id="f_state" name="vehicle_state">
+              <option value="functional"   data-i18n="vs1">Funcțional</option>
+              <option value="nefunctional" data-i18n="vs2">Nefuncțional</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="f_urgency" data-i18n="f_urgency">Urgență</label>
+            <select id="f_urgency" name="urgency">
+              <option value="normal" data-i18n="ug1">Normal</option>
+              <option value="urgent" data-i18n="ug2">Urgent (24–48h)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="f_budget" data-i18n="f_budget">Buget estimat (€)</label>
+            <input type="number" id="f_budget" name="budget" min="0">
+          </div>
+          <div class="form-group">
+            <label for="f_date" data-i18n="f_date">Data estimată</label>
+            <input type="date" id="f_date" name="date">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f_message" data-i18n="f_message">Mesaj</label>
+          <textarea id="f_message" name="message" rows="3"></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn-submit" id="submitBtn" data-i18n="f_submit">Primește oferta</button>
+      <div id="formMsg" class="form-msg" role="alert"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== CUM FUNCȚIONEAZĂ ===== -->
+<section id="how" class="how-it-works">
+  <div class="container">
+    <h2 data-i18n="how_title">Cum funcționează</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3 data-i18n="step1_title">Trimiți cererea</h3>
+        <p data-i18n="step1_desc">Completezi formularul sau ne scrii pe WhatsApp. Răspundem în 15 minute.</p>
+      </div>
+      <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3 data-i18n="step2_title">Preluăm mașina</h3>
+        <p data-i18n="step2_desc">Venim la adresa ta în Europa. Preluare în maxim 24–48h.</p>
+      </div>
+      <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3 data-i18n="step3_title">Livrăm în 3–5 zile</h3>
+        <p data-i18n="step3_desc">Predăm mașina direct la adresa ta din România.</p>
+      </div>
+    </div>
+    <div class="how-cta">
+      <a href="#contact" class="btn-primary" data-i18n="how_cta">Cere ofertă acum</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SLIDER ===== -->
+<section class="slider-section" aria-label="Galerie foto">
+  <div class="slider-wrapper">
+    <div class="slider" id="slider">
+      <div class="slide"><img src="Transport_pics/transport_flota.jpg" alt="Flota platforme transport auto Germania Romania" loading="lazy"></div>
+      <div class="slide"><img src="Transport_pics/transport_livrareclient.jpg" alt="Livrare auto direct la client Romania" loading="lazy"></div>
+      <div class="slide"><img src="Transport_pics/transport_actiune1.jpg" alt="Transport auto in actiune platforma masini Europa" loading="lazy"></div>
+    </div>
+    <button class="slider-btn prev" id="sliderPrev" aria-label="Înapoi"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next" id="sliderNext" aria-label="Înainte"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ===== RECENZII ===== -->
+<section id="reviews" class="reviews">
+  <div class="container">
+    <h2 data-i18n="reviews_title">Ce spun clienții</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p data-i18n="r1_text">„A întârziat o zi din cauza vremii, dar am fost informat constant. Mașina a ajuns în perfectă stare. Recomand cu încredere!"</p>
+        <div class="review-author">
+          <div class="author-avatar">MB</div>
+          <div><strong data-i18n="r1_name">Mihai B.</strong><span data-i18n="r1_loc">București</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p data-i18n="r2_text">„Preluare în aceeași zi din Franța. Livrare acasă în 5 zile. Mașina a ajuns perfectă. Prețuri corecte."</p>
+        <div class="review-author">
+          <div class="author-avatar">AC</div>
+          <div><strong data-i18n="r2_name">Andrei C.</strong><span data-i18n="r2_loc">Cluj</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p data-i18n="r3_text">„Al doilea transport cu ei. Serioși, punctuali, fără surprize. Singurul serviciu pe care îl recomand."</p>
+        <div class="review-author">
+          <div class="author-avatar">CT</div>
+          <div><strong data-i18n="r3_name">Cristian T.</strong><span data-i18n="r3_loc">Timișoara</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACOPERIRE EUROPA ===== -->
+<section class="coverage">
+  <div class="coverage-inner">
+    <img src="Transport_pics/transport_hartaeuropa.jpg" alt="Acoperire transport auto toata Europa harta rute" loading="lazy">
+    <div class="coverage-overlay">
+      <h2 data-i18n="coverage_title">Transport auto Europa România</h2>
+      <p data-i18n="coverage_countries">Germania · Franța · Polonia · Italia · Belgia · Olanda</p>
+      <a href="#contact" class="btn-primary" data-i18n="coverage_cta">Cere ofertă acum</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIGURANȚĂ ===== -->
+<section class="safety">
+  <div class="container">
+    <div class="safety-grid">
+      <div class="safety-img">
+        <img src="Transport_pics/transport_detalii.jpg" alt="Siguranta transport auto fixare vehicule chingi platforma" loading="lazy">
+      </div>
+      <div class="safety-text">
+        <h2 data-i18n="safety_title">Siguranță garantată</h2>
+        <p class="safety-seo">Platformă auto Germania România – autorizată UE.</p>
+        <ul class="safety-list">
+          <li><i class="fas fa-check"></i><span data-i18n="s_item1">Fixare profesională cu chingi și blocatoare</span></li>
+          <li><i class="fas fa-check"></i><span data-i18n="s_item2">Transport autorizat UE</span></li>
+          <li><i class="fas fa-check"></i><span data-i18n="s_item3">Asigurare completă inclusă</span></li>
+          <li><i class="fas fa-check"></i><span data-i18n="s_item4">Verificare stare la preluare și livrare</span></li>
+        </ul>
+        <a href="#contact" class="btn-primary" data-i18n="safety_cta">Vreau ofertă</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-cta-bar">
+  <div class="container">
+    <a href="#contact" class="btn-primary" data-i18n="how_cta">Cere ofertă acum</a>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <a href="#home" class="logo" style="justify-content:center;margin-bottom:16px;">
+      <span class="logo-icon">🚛</span>
+      <span class="logo-text">AutoTransport<strong>Europa</strong></span>
+    </a>
+    <div class="footer-links">
+      <a href="tel:+40700000000"><i class="fas fa-phone"></i> +40 700 000 000</a>
+      <a href="https://wa.me/40700000000?text=Salut%2C+vreau+oferta+transport+auto%3A%0AGermania+-%3E+Romania%0ATelefon%3A+" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+    <div class="social-links">
+      <a href="https://facebook.com/YOUR_PAGE" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+      <a href="https://wa.me/40700000000?text=Salut%2C+vreau+oferta+transport+auto%3A%0AGermania+-%3E+Romania%0ATelefon%3A+" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <div class="footer-trust">
+      <span><i class="fas fa-building"></i> Firmă înregistrată în România</span>
+      <span><i class="fas fa-certificate"></i> Transport autorizat UE</span>
+      <span><i class="fas fa-file-invoice"></i> Factură disponibilă</span>
+    </div>
+    <p class="footer-rights">&copy; <span id="year"></span> AutoTransportEuropa. <span data-i18n="footer_rights">Toate drepturile rezervate.</span></p>
+  </div>
+</footer>
+
+<!-- ===== STICKY CTA BAR ===== -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="https://wa.me/40700000000?text=Salut%2C+vreau+oferta+transport+auto%3A%0AGermania+-%3E+Romania%0ATelefon%3A+" class="sticky-wa" target="_blank" rel="noopener">
+    <i class="fab fa-whatsapp"></i><span data-i18n="sticky_wa">WhatsApp</span>
+  </a>
+  <a href="tel:+40700000000" class="sticky-call">
+    <i class="fas fa-phone"></i><span data-i18n="sticky_call">Sună acum</span>
+  </a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AutoTransportEuropa",
+  "description": "Transport auto profesional din Germania, Franta, Polonia, Italia catre Romania. Preluare in 24h. Asigurare inclusa.",
+  "telephone": "+40700000000",
+  "areaServed": ["Germany","France","Poland","Italy","Belgium","Netherlands","Romania"],
+  "serviceType": ["Transport auto international","Transport masini Europa Romania","Platforma auto"],
+  "priceRange": "Contact pentru oferta"
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
